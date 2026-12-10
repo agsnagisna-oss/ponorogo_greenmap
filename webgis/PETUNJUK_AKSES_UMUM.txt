@@ -1,0 +1,6 @@
+PONOROGO GREENMAP - VERSI AKSES UMUM
+
+Buka index.html untuk melihat peta persebaran 23 TPS3R, dashboard status, pencarian, filter, dan radius buffer.
+Tidak terdapat portal petugas, formulir monitoring, maupun rekap admin dalam paket ini.
+Peta dasar daring membutuhkan koneksi internet.
+Sebelum publikasi, verifikasi izin penayangan data atribut, foto, dan titik TPS3R dengan DLH Kabupaten Ponorogo.
