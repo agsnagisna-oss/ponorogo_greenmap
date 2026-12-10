@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="initial-scale=1,user-scalable=no,maximum-scale=1,width=device-width">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="mobile-web-app-capable" content="yes">
         <meta name="apple-mobile-web-app-capable" content="yes">
         <link rel="stylesheet" href="css/leaflet.css">
@@ -94,6 +94,38 @@ html, body {
 .leaflet-control-layers{max-height:calc(100vh - 120px);overflow:auto;border-radius:12px!important;box-shadow:0 3px 15px #0003!important}
 .leaflet-control-layers-expanded{max-width:min(320px,calc(100vw - 32px));font-size:13px}
 @media(max-width:700px){#greenmap-panel{top:70px;left:12px;width:calc(100vw - 24px);max-width:380px;max-height:calc(100vh - 150px);padding:18px}#gm-open{top:70px;left:12px}#greenmap-panel h1{font-size:19px}}
+@media screen and (max-width: 768px) {
+    #greenmap-panel {
+        top: 65px !important;
+        left: 10px !important;
+        width: calc(100vw - 20px) !important;
+        max-width: 360px !important;
+        max-height: 75dvh !important;
+        overflow-y: auto !important;
+        box-sizing: border-box !important;
+    }
+
+    .leaflet-control-layers {
+        max-width: 75vw !important;
+        max-height: 60dvh !important;
+        overflow-y: auto !important;
+    }
+
+    .leaflet-popup {
+        max-width: calc(100vw - 24px) !important;
+    }
+
+    .leaflet-popup-content {
+        max-width: calc(100vw - 80px) !important;
+        max-height: 55dvh !important;
+        overflow-y: auto !important;
+    }
+
+    #gm-open {
+        top: 65px !important;
+        left: 10px !important;
+    }
+}
 </style>
         <title>PONOROGO GREENMAP | WebGIS TPS3R Kabupaten Ponorogo</title>
     </head>
@@ -994,7 +1026,7 @@ fillOpacity: 0.35
 				addClassToPopupIfMedia(content, e.popup);
 			});
 
-var namaTPS = feature.properties['NAMA'] || '';
+var namaTPS = String(feature.properties['NAMA'] || '').trim();
 
 var daftarFoto = {
     'TPS3R Stasiun': 'TPS 3 R STASIUN.jpeg',
